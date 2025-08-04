@@ -99,6 +99,22 @@
             "required": true
         },
         {
+            "key": "store-format",
+            "name": "What format should be used to store the data?",
+            "type": "radio",
+            "choices": [
+                {
+                    "name": "Raw JSON from Fitbit API",
+                    "value": "raw"
+                },
+                {
+                    "name": "HL7 FHIR Resource JSON",
+                    "value": "fhir"
+                }
+            ],
+            "required": true
+        },
+        {
             "key": "sleeplogrepeating-form",
             "name": "Select Sleep Log Repeating form to add data for each day:",
             "type": "form-list",

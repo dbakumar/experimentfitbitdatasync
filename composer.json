@@ -1,0 +1,6 @@
+{
+    "require": {
+        "dcarbone/php-fhir": "^2.1"
+    },
+    "minimum-stability": "dev"
+}
